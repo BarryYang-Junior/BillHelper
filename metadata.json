@@ -1,0 +1,5 @@
+{
+  "name": "BillHelper",
+  "description": "A lightweight, privacy-focused personal bookkeeping application with offline capability and account management.",
+  "requestFramePermissions": []
+}
